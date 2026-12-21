@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comp-analysis"
+version = "1.0.0"
+description = "Comparing YOLOv8, Faster R-CNN, and RT-DETR for license plate detection and OCR"
+authors = [{ name = "Amine Sadik" }]
+license = { file = "LICENSE" }
+requires-python = "==3.11.9"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["src"]

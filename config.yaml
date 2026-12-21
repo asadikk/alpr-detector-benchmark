@@ -1,0 +1,38 @@
+data:
+  repo: keremberke/license-plate-object-detection
+  raw_dir: data/raw
+  yolo_dir: data/yolo
+  splits: [train, valid, test]
+
+training:
+  imgsz: 512
+  epochs: 10
+  batch: 16
+  device: mps
+  seed: 42
+  workers: 4
+
+models:
+  yolov8:
+    weights: yolov8n.pt
+  rtdetr:
+    weights: rtdetr-l.pt
+    batch: 4
+  fasterrcnn:
+    lr: 0.01
+    momentum: 0.9
+    weight_decay: 0.0001
+    batch: 8
+
+evaluation:
+  conf: 0.25
+  iou: 0.5
+  latency_images: 200
+
+ocr:
+  languages: [en]
+  min_chars: 4
+  upscale_height: 128
+  clahe: false
+  pad: 0
+  gray: true
