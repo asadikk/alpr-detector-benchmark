@@ -1,11 +1,5 @@
 <h1 align="center">One-Stage, Two-Stage, or Transformer?<br>A Comparative Study of License Plate Detection with Downstream OCR</h1>
 
-<p align="center">
-  Amine Sadik<br>
-  Oregon State University<br>
-  Corvallis, OR, USA
-</p>
-
 A comparison of three object detectors, one from each major family, on license plate detection. Each detector feeds the same EasyOCR recognizer, so the comparison covers what a detector does to the final plate reading and not only its box metrics. The models are YOLOv8n (one-stage), Faster R-CNN with a MobileNetV3-Large-FPN backbone (two-stage), and RT-DETR-L (transformer).
 
 [Read the technical report (PDF)](<assets/report.pdf>)
